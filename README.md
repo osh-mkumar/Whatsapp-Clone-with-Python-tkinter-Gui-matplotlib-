@@ -11,11 +11,9 @@ This project serves as both a UI clone and a data analysis tool. It features a m
 * **Modern GUI**: A responsive interface mimicking the WhatsApp mobile/web experience using Tkinter.
 * **Contact Management**: Simulated contact list and active chat windows.
 * **Chat Analytics**:
-* **Message Frequency**: Visualizes the number of messages sent over time.
-* **Activity Heatmaps**: Shows the most active hours of the day using Matplotlib.
-* **User Contributions**: Comparison of messages sent between different participants.
-
-
+    * **Message Frequency**: Visualizes the number of messages sent over time.
+    * **Activity Heatmaps**: Shows the most active hours of the day using Matplotlib.
+    * **User Contributions**: Comparison of messages sent between different participants.
 * **Theming**: Dark and Light mode support for a better user experience.
 
 ## 🛠 Tech Stack
@@ -25,11 +23,6 @@ This project serves as both a UI clone and a data analysis tool. It features a m
 * **Data Visualization**: Matplotlib
 * **Data Handling**: JSON / CSV (for storing chat history)
 
-## 📸 Screenshots
-
-*(Add your own screenshots here to make your profile stand out!)*
-
-> `[Insert UI Screenshot]` | `[Insert Analytics Graph Screenshot]`
 
 ## ⚙️ Installation & Usage
 
